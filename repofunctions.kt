@@ -6,8 +6,10 @@ import com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.Abs
 import com.pierfrancescosoffritti.androidyoutubeplayer.core.player.options.IFramePlayerOptions
 import com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
 
+//A Regex (Regular Expression) function is a tool used to find, match, or replace specific patterns within text.
 
 // --- HELPER FUNCTION: EXTRACT YOUTUBE ID ---
+
 fun extractYoutubeVideoId(url: String): String {
     val trimmedUrl = url.trim()
     if (trimmedUrl.length == 11 && !trimmedUrl.contains("://")) return trimmedUrl
